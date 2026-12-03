@@ -14,14 +14,14 @@ x install cline
 
 ## Code insight
 
-Total: **1,082,687** lines of code across **3786** files in the top 5 languages.
+Total: **1,082,745** lines of code across **3787** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| TypeScript | 830,261 | 45,354 | 51,323 | 2691 |
+| TypeScript | 830,302 | 45,365 | 51,329 | 2692 |
 | Tsx | 196,967 | 5,447 | 15,467 | 844 |
 | Json | 34,441 | 0 | 16 | 163 |
-| JavaScript | 7,247 | 942 | 621 | 46 |
+| JavaScript | 7,264 | 946 | 623 | 46 |
 | Css | 6,147 | 368 | 584 | 42 |
 
 ## Source
@@ -33,27 +33,27 @@ Total: **1,082,687** lines of code across **3786** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v4.1.28` (2026-11-26)
-- **Last commit**: 2026-11-28
+- **Last commit**: 2026-12-01
 - **Assets in release**: 1
 
 ## Popularity
 
-- **Stars**: 72,029 · **Forks**: 8,001 · **Open issues**: 5,128 · **Contributors**: 377
+- **Stars**: 72,039 · **Forks**: 8,011 · **Open issues**: 5,134 · **Contributors**: 377
 
 ## Totals (cumulative)
 
-- **Releases**: 476 · **Merged PRs**: 5182 · **Open PRs**: 893 · **Closed issues**: 4195 · **Open issues**: 933 · **Commits**: 7797
+- **Releases**: 476 · **Merged PRs**: 5183 · **Open PRs**: 894 · **Closed issues**: 4197 · **Open issues**: 937 · **Commits**: 7798
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-01 | 8 | 45 | 150 | 18 | 130 | 49 |
-| last60d | 2026-10-02 | 35 | 242 | 325 | 54 | 271 | 255 |
-| 90d | 2026-09-02 | 75 | 531 | 516 | 150 | 488 | 589 |
-| last180d | 2026-06-04 | 100 | 1544 | 838 | 475 | 742 | 1671 |
-| 360d | 2025-12-06 | 100 | 2581 | 889 | 1266 | 913 | 3516 |
-| last720d | 2024-12-11 | 100 | 5170 | 893 | 3656 | 931 | 6852 |
+| 30d | 2026-11-03 | 8 | 33 | 137 | 13 | 129 | 50 |
+| last60d | 2026-10-04 | 30 | 236 | 318 | 46 | 263 | 256 |
+| 90d | 2026-09-04 | 69 | 499 | 502 | 147 | 476 | 590 |
+| last180d | 2026-06-06 | 100 | 1536 | 834 | 475 | 741 | 1672 |
+| 360d | 2025-12-08 | 100 | 2572 | 890 | 1253 | 916 | 3517 |
+| last720d | 2024-12-13 | 100 | 5171 | 894 | 3651 | 935 | 6831 |
 
 ## Release assets
 
@@ -70,4 +70,4 @@ Install metadata for cline lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261201.yml` · 2026-12-01T17:12:59Z._
+_Snapshot: `data/card/261203.yml` · 2026-12-03T00:41:10Z._
