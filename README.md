@@ -38,37 +38,28 @@ Total: **1,108,424** lines of code across **3839** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 72,250 · **Forks**: 8,151 · **Open issues**: 5,199 · **Contributors**: 378
+- **Stars**: 72,230 · **Forks**: 8,170 · **Open issues**: 5,207 · **Contributors**: 378
 
 ## Totals (cumulative)
 
-- **Releases**: 481 · **Merged PRs**: 5199 · **Open PRs**: 969 · **Closed issues**: 4256 · **Open issues**: 943 · **Commits**: 7819
+- **Releases**: 481 · **Merged PRs**: 5199 · **Open PRs**: 971 · **Closed issues**: 4259 · **Open issues**: 948 · **Commits**: 7819
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-18 | 13 | 26 | 135 | 10 | 123 | 47 |
-| last60d | 2026-10-19 | 17 | 140 | 304 | 30 | 253 | 163 |
-| 90d | 2026-09-19 | 62 | 385 | 501 | 98 | 465 | 449 |
-| last180d | 2026-06-21 | 100 | 1431 | 887 | 467 | 728 | 1531 |
-| 360d | 2025-12-23 | 100 | 2455 | 962 | 1221 | 917 | 3402 |
-| last720d | 2024-12-28 | 100 | 5182 | 969 | 3637 | 943 | 6767 |
+| 30d | 2026-11-19 | 13 | 25 | 132 | 10 | 125 | 47 |
+| last60d | 2026-10-20 | 17 | 122 | 304 | 29 | 258 | 163 |
+| 90d | 2026-09-20 | 62 | 384 | 496 | 96 | 464 | 449 |
+| last180d | 2026-06-22 | 100 | 1413 | 882 | 470 | 732 | 1531 |
+| 360d | 2025-12-24 | 100 | 2455 | 964 | 1221 | 922 | 3402 |
+| last720d | 2024-12-29 | 100 | 5181 | 971 | 3634 | 948 | 6763 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
 | [cline-4.1.30.vsix](https://github.com/cline/cline/releases/download/v4.1.30/cline-4.1.30.vsix) | 13.7 MiB | `other` |
-
-## Distribution status
-
-Reported by **3** distros on [repology.org](https://repology.org/project/cline). **2** are ✅ on the latest upstream release, **1** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Homebrew | `3.0.3` | ⚠️ outdated |
-| Nix unstable | `3.0.74` | ✅ latest |
 
 ## Improve this data
 
@@ -79,4 +70,4 @@ Install metadata for cline lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261218.yml` · 2026-12-18T06:19:34Z._
+_Snapshot: `data/card/261219.yml` · 2026-12-19T06:19:10Z._
