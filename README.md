@@ -38,22 +38,22 @@ Total: **1,108,424** lines of code across **3839** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 72,403 · **Forks**: 8,278 · **Open issues**: 5,229 · **Contributors**: 378
+- **Stars**: 72,428 · **Forks**: 8,288 · **Open issues**: 5,231 · **Contributors**: 378
 
 ## Totals (cumulative)
 
-- **Releases**: 481 · **Merged PRs**: 5199 · **Open PRs**: 1016 · **Closed issues**: 4319 · **Open issues**: 910 · **Commits**: 7819
+- **Releases**: 481 · **Merged PRs**: 5199 · **Open PRs**: 1023 · **Closed issues**: 4324 · **Open issues**: 907 · **Commits**: 7819
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-28 | 5 | 11 | 156 | 5 | 115 | 21 |
-| last60d | 2026-10-29 | 13 | 71 | 296 | 24 | 238 | 81 |
-| 90d | 2026-09-29 | 49 | 284 | 470 | 66 | 408 | 298 |
-| last180d | 2026-07-01 | 100 | 1264 | 909 | 474 | 687 | 1354 |
-| 360d | 2026-01-02 | 100 | 2427 | 1009 | 1254 | 885 | 3344 |
-| last720d | 2025-01-07 | 100 | 5175 | 1016 | 3649 | 910 | 6739 |
+| 30d | 2026-11-29 | 5 | 11 | 163 | 4 | 105 | 21 |
+| last60d | 2026-10-30 | 13 | 61 | 299 | 23 | 234 | 81 |
+| 90d | 2026-09-30 | 48 | 274 | 473 | 64 | 391 | 298 |
+| last180d | 2026-07-02 | 100 | 1264 | 916 | 478 | 683 | 1354 |
+| 360d | 2026-01-03 | 100 | 2427 | 1016 | 1256 | 882 | 3344 |
+| last720d | 2025-01-08 | 100 | 5174 | 1023 | 3648 | 907 | 6736 |
 
 ## Release assets
 
@@ -70,4 +70,4 @@ Install metadata for cline lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261228.yml` · 2026-12-28T07:27:05Z._
+_Snapshot: `data/card/261229.yml` · 2026-12-29T07:45:56Z._
