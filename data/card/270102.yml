@@ -1,0 +1,188 @@
+about:
+  description: "Autonomous coding agent as an SDK, IDE extension, or CLI assistant."
+  license: Apache-2.0
+  homepage: https://cline.bot
+  head: 9989d14
+  archived: false
+  latestVersion: "v4.1.30"
+  latestRelease: "v4.1.30"
+  latestPrerelease: "desktop-v0.0.23-beta.1"
+  collectedAt: 2027-01-02T07:16:01Z
+timeline:
+  created: 2024-07-06
+  lastCommit: 2026-12-16
+  lastVersion: 2026-12-16
+  lastRelease: 2026-12-16
+  lastPrerelease: 2026-09-03
+popularity:
+  star: 72493
+  watcher: 291
+  fork: 8311
+  release: 481
+  contributor: 375
+  pullRequest: 8970
+  issue: 5243
+language:
+  TypeScript: 33297811
+  JavaScript: 298996
+  CSS: 207889
+  Rust: 143075
+  HTML: 35832
+  Shell: 26817
+  Python: 7735
+  PowerShell: 7486
+  NSIS: 3111
+totalBytes: 34028752
+recent:
+  last30d:
+    since: 2026-12-03
+    release: 5
+    mergedPR: 11
+    openPR: 171
+    closedIssue: 4
+    openIssue: 101
+    commit: 21
+  last60d:
+    since: 2026-11-03
+    release: 13
+    mergedPR: 48
+    openPR: 302
+    closedIssue: 20
+    openIssue: 231
+    commit: 81
+  last90d:
+    since: 2026-10-04
+    release: 35
+    mergedPR: 251
+    openPR: 474
+    closedIssue: 59
+    openIssue: 359
+    commit: 297
+  last180d:
+    since: 2026-07-06
+    release: 100
+    mergedPR: 1245
+    openPR: 929
+    closedIssue: 500
+    openIssue: 648
+    commit: 1353
+  last360d:
+    since: 2026-01-07
+    release: 100
+    mergedPR: 2392
+    openPR: 1034
+    closedIssue: 1284
+    openIssue: 849
+    commit: 3343
+  last720d:
+    since: 2025-01-12
+    release: 100
+    mergedPR: 5167
+    openPR: 1041
+    closedIssue: 3674
+    openIssue: 870
+    commit: 6724
+total:
+  release: 481
+  mergedPR: 5196
+  openPR: 1041
+  closedIssue: 4373
+  openIssue: 870
+  commit: 7819
+---
+path: /home/runner/.x-repo/github.com/cline/cline
+collectedAt: 2027-01-02T07:16:33Z
+loc:
+  TypeScript:
+    code: 851714
+    comments: 45890
+    blanks: 51960
+    files: 2729
+  Tsx:
+    code: 201189
+    comments: 5576
+    blanks: 15714
+    files: 859
+  Json:
+    code: 34464
+    comments: 0
+    blanks: 16
+    files: 163
+  JavaScript:
+    code: 7268
+    comments: 949
+    blanks: 625
+    files: 46
+  Css:
+    code: 6147
+    comments: 368
+    blanks: 584
+    files: 42
+  Rust:
+    code: 3411
+    comments: 150
+    blanks: 260
+    files: 9
+  Protobuf:
+    code: 2809
+    comments: 516
+    blanks: 534
+    files: 25
+  Sh:
+    code: 480
+    comments: 163
+    blanks: 119
+    files: 16
+  Html:
+    code: 222
+    comments: 0
+    blanks: 13
+    files: 5
+  Python:
+    code: 213
+    comments: 18
+    blanks: 47
+    files: 8
+  Svg:
+    code: 183
+    comments: 0
+    blanks: 0
+    files: 24
+  Xml:
+    code: 117
+    comments: 30
+    blanks: 0
+    files: 7
+  PowerShell:
+    code: 109
+    comments: 37
+    blanks: 25
+    files: 2
+  Yaml:
+    code: 55
+    comments: 10
+    blanks: 13
+    files: 2
+  Toml:
+    code: 43
+    comments: 13
+    blanks: 9
+    files: 3
+  Markdown:
+    code: 0
+    comments: 14089
+    blanks: 4443
+    files: 105
+  Text:
+    code: 0
+    comments: 558
+    blanks: 133
+    files: 12
+total:
+  code: 1110766
+  comments: 68722
+  blanks: 74778
+  files: 4057
+---
+
+---
